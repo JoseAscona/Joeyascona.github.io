@@ -12,6 +12,37 @@ if ('serviceWorker' in navigator) {
 }
 
 
+/* Nombres de los jugadores: se guardan en este navegador */
+const camposNombre = [1, 2, 3].map(function (n) {
+  return document.querySelector("#nombre" + n);
+});
+
+camposNombre.forEach(function (campo, i) {
+  const clave = "calcurako-nombre" + (i + 1);
+
+  // localStorage puede estar bloqueado (por ejemplo, en modo privado)
+  try {
+    campo.value = localStorage.getItem(clave) || "";
+  } catch (e) {
+    console.log('No se pudieron leer los nombres', e);
+  }
+
+  campo.addEventListener("input", function () {
+    try {
+      localStorage.setItem(clave, campo.value.trim());
+    } catch (e) {
+      console.log('No se pudieron guardar los nombres', e);
+    }
+  });
+
+  campo.addEventListener("keypress", function (e) {
+    if (e.key == "Enter") {
+      (camposNombre[i + 1] || corte1).focus();
+    }
+  });
+});
+
+
 const corte1 = document.querySelector("#corte1");
 const muerto1 = document.querySelector("#muerto1");
 const comodin1 = document.querySelector("#comodin1");

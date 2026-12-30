@@ -33,6 +33,10 @@ body {
   text-align: center;
 }
 
+.calculadora td .nombre {
+  font-weight: bold;
+}
+
 #subtotal1 {
   display: block;
   width: 72px;

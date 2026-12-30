@@ -1,12 +1,12 @@
-var cacheName = 'CSv2';
+var cacheName = 'CSv3';
 
 var cachedFiles = [
-    '/',
-    '/index.html',
-    '/funcionalidad.js',
-    '/manifest.json',
-    '/wood.jpg',
-    '/estilo.css'
+    './',
+    './index.html',
+    './funcionalidad.js',
+    './manifest.json',
+    './wood.jpg',
+    './estilo.css'
 ];
 
 
