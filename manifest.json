@@ -3,7 +3,7 @@
     "short_name": "PWAC",
     "icons": [
         {
-            "src": "/android-chrome-144x144.png",
+            "src": "./android-chrome-144x144.png",
             "sizes": "144x144",
             "type": "image/png"
         }
@@ -11,5 +11,5 @@
     "theme_color": "#43a0f7",
     "background_color": "#43a0f7",
     "display": "standalone",
-    "start_url": "/index.html"
+    "start_url": "./index.html"
 }
